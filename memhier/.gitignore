@@ -1,0 +1,11 @@
+*.obj
+*.o
+
+
+*.exe
+*.out
+*.log
+*.txt
+
+main.c
+mem
